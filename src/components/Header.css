@@ -1,0 +1,236 @@
+/* ENCABEZADO FIJO */
+
+.header-tienda {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #ffe4f0;
+  border-bottom: 3px solid #f7b5d2;
+  box-shadow: 0 4px 15px rgba(201, 79, 145, 0.15);
+}
+
+.header-superior {
+  padding: 12px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-tienda {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 40px;
+}
+
+.logo-tienda h1 {
+  color: #c94f91;
+  margin: 0;
+  font-size: 25px;
+}
+
+.logo-tienda p {
+  margin: 3px 0 0;
+  color: #8b4770;
+  font-size: 14px;
+}
+
+/* MENU */
+
+.menu-tienda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px 15px;
+}
+
+.menu-tienda button {
+  background: transparent;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 20px;
+  color: #9d3974;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-tienda button:hover {
+  background: #f9c8e1;
+}
+
+.menu-tienda button.link-activo {
+  background: #d9579d;
+  color: white;
+  box-shadow: 0 3px 8px rgba(201, 79, 145, 0.2);
+}
+
+/* CARRITO */
+
+.contador-carrito {
+  background: white;
+  color: #c94f91;
+  padding: 3px 8px;
+  border-radius: 15px;
+  margin-left: 3px;
+}
+
+/* BOTON MOVIL */
+
+.menu-toggle {
+  display: none;
+  background: #e96eae;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* RESPONSIVA */
+
+@media (max-width: 900px) {
+  .header-tienda {
+    position: sticky;
+    top: 0;
+  }
+
+  .header-superior {
+    padding: 12px 18px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .menu-tienda {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 18px 18px;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .menu-tienda.menu-abierto {
+    display: flex;
+  }
+
+  .menu-tienda button {
+    width: 100%;
+    text-align: center;
+    padding: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-icon {
+    font-size: 32px;
+  }
+
+  .logo-tienda h1 {
+    font-size: 20px;
+  }
+
+  .logo-tienda p {
+    font-size: 12px;
+  }
+
+  .header-superior {
+    padding: 10px;
+  }
+}
+/* Menú de administración */
+.administracion-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.boton-administracion {
+  cursor: pointer;
+}
+
+/* Submenú */
+.submenu-administracion {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 180px;
+  background: #fff0f6;
+  border: 1px solid #f3b6d2;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 6px 15px rgba(214, 105, 158, 0.18);
+  z-index: 1001;
+}
+
+.submenu-administracion button {
+  width: 100%;
+  text-align: left;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #8b4568;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submenu-administracion button:hover {
+  background: #f8d7e8;
+  color: #a04475;
+}
+
+.submenu-administracion .link-activo {
+  background: #f8d7e8;
+  color: #a04475;
+}
+
+/* Adaptación a menú móvil */
+@media (max-width: 900px) {
+  .administracion-menu {
+    width: 100%;
+  }
+
+  .submenu-administracion {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    margin-top: 5px;
+    border-radius: 10px;
+  }
+
+  .boton-administracion {
+    width: 100%;
+  }
+}
+/* LOGO DE SAKURA FIGURES */
+.logo-tienda {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.imagen-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.logo-tienda h1 {
+  margin: 0;
+}
+
+.logo-tienda p {
+  margin: 5px 0 0;
+}
