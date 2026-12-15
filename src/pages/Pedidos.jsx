@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react";
-import "tablas.css";
+import "./tablas.css";
 
 function Pedidos() {
   const API = "http://localhost:3001/pedidos";
