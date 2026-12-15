@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import "./tablas.css";
 
 function Productos() {
-  const API = "http://localhost:3001/productos";
+  const API = "https://paginadinamicaokuyasu.onrender.com/productos";
 
   const [productos, setProductos] = useState([]);
   const [nombre, setNombre] = useState("");
