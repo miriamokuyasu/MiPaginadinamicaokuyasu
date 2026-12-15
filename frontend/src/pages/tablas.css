@@ -1,0 +1,313 @@
+
+/* ===== DISEÑO GENERAL ===== */
+.admin-sakura {
+  min-height: 100vh;
+  padding: 40px 25px;
+  background: #fff3f8;
+  color: #70465a;
+  font-family: "Segoe UI", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.admin-sakura-contenido {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* ===== TITULOS ===== */
+.admin-sakura .admin-sakura-titulo {
+  color: #c05d8c;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.admin-sakura .admin-sakura-descripcion {
+  color: #98677e;
+  text-align: center;
+  margin: 0 0 30px;
+}
+
+/* ===== FORMULARIO ===== */
+.admin-sakura .formulario-sakura {
+  display: block;
+  width: 100%;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid #f5d6e4;
+  box-shadow: 0 5px 20px rgba(190, 105, 145, 0.13);
+  margin-bottom: 30px;
+  box-sizing: border-box;
+}
+
+.admin-sakura .subtitulo-sakura {
+  color: #c05d8c;
+  font-size: 21px;
+  margin: 0 0 25px;
+}
+
+/* ===== CAMPOS ===== */
+.admin-sakura .campos-sakura {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.admin-sakura .campo-sakura {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.admin-sakura .campo-sakura label {
+  color: #89566e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-sakura .campo-sakura input,
+.admin-sakura .campo-sakura select {
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 13px;
+  border: 1px solid #eac3d4;
+  border-radius: 11px;
+  background: #fffafd;
+  color: #70465a;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.admin-sakura .campo-sakura input:focus,
+.admin-sakura .campo-sakura select:focus {
+  border-color: #d77da5;
+  box-shadow: 0 0 0 3px rgba(215, 125, 165, 0.15);
+}
+
+/* ===== BOTONES DEL FORMULARIO ===== */
+.admin-sakura .botones-formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-sakura .btn-guardar,
+.admin-sakura .btn-limpiar {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 22px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-sakura .btn-guardar {
+  background: #d77da5;
+  color: #ffffff;
+}
+
+.admin-sakura .btn-guardar:hover {
+  background: #bd608b;
+  transform: translateY(-2px);
+}
+
+.admin-sakura .btn-limpiar {
+  background: #f9e1ec;
+  color: #995574;
+}
+
+.admin-sakura .btn-limpiar:hover {
+  background: #f2cbdc;
+}
+
+/* ===== MENSAJES ===== */
+.admin-sakura .mensaje-sakura {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: #e9f8ed;
+  color: #39784b;
+  border: 1px solid #c6e8ce;
+}
+
+.admin-sakura .error-sakura {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: #fff0f0;
+  color: #b54747;
+  border: 1px solid #f2cccc;
+}
+
+/* ===== CONTENEDOR DE TABLA ===== */
+.admin-sakura .tabla-contenedor {
+  width: 100%;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #f5d6e4;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(190, 105, 145, 0.13);
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+.admin-sakura .tabla-titulo {
+  color: #c05d8c;
+  font-size: 21px;
+  margin: 0 0 20px;
+}
+
+/* ===== BUSCADOR ===== */
+.admin-sakura .tabla-buscador {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.admin-sakura .tabla-buscador input {
+  flex: 1;
+  min-width: 180px;
+  padding: 11px 14px;
+  border: 1px solid #eac3d4;
+  border-radius: 11px;
+  background: #fffafd;
+  color: #70465a;
+  outline: none;
+}
+
+.admin-sakura .tabla-buscador input:focus {
+  border-color: #d77da5;
+  box-shadow: 0 0 0 3px rgba(215, 125, 165, 0.15);
+}
+
+/* ===== TABLA ===== */
+.admin-sakura .tabla-sakura {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-sakura .tabla-sakura th {
+  padding: 15px 13px;
+  background: #f9e1ec;
+  color: #995574;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.admin-sakura .tabla-sakura td {
+  padding: 14px 13px;
+  border-bottom: 1px solid #f5e4ec;
+  color: #70465a;
+  font-size: 14px;
+}
+
+.admin-sakura .tabla-sakura tbody tr:hover {
+  background: #fff7fa;
+}
+
+/* ===== BOTONES DE TABLA ===== */
+.admin-sakura .btn-sakura,
+.admin-sakura .tabla-acciones button {
+  border: none;
+  border-radius: 9px;
+  padding: 9px 13px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-sakura .btn-buscar {
+  background: #d77da5;
+  color: #ffffff;
+}
+
+.admin-sakura .btn-todos {
+  background: #f9e1ec;
+  color: #995574;
+}
+
+.admin-sakura .tabla-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-sakura .btn-editar {
+  background: #f9e1b8;
+  color: #805b24;
+}
+
+.admin-sakura .btn-eliminar {
+  background: #f8d5d5;
+  color: #a33e3e;
+}
+
+.admin-sakura .btn-sakura:hover,
+.admin-sakura .tabla-acciones button:hover {
+  filter: brightness(0.96);
+  transform: translateY(-1px);
+}
+
+.admin-sakura button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.admin-sakura .tabla-vacia {
+  padding: 25px;
+  text-align: center;
+  color: #98677e;
+}
+
+/* ===== AVISO ===== */
+.admin-sakura .aviso-productos {
+  padding: 14px;
+  margin-bottom: 20px;
+  background: #fff7e8;
+  border: 1px solid #f3dfb8;
+  border-radius: 12px;
+  color: #87652e;
+}
+
+/* ===== DISEÑO RESPONSIVO ===== */
+@media (max-width: 750px) {
+  .admin-sakura {
+    padding: 25px 15px;
+  }
+
+  .admin-sakura .campos-sakura {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sakura .formulario-sakura,
+  .admin-sakura .tabla-contenedor {
+    padding: 20px;
+  }
+
+  .admin-sakura .admin-sakura-titulo {
+    font-size: 24px;
+  }
+
+  .admin-sakura .tabla-buscador {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-sakura .tabla-buscador input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
